@@ -76,7 +76,7 @@ def h(x):
     return np.abs(np.sum(x) - 1)
 ```
 
-> If you have more than on constraint, please return a vector containing the value from each constraint from the constraint function.
+> If you have more than one constraint, please return a vector containing the value from each constraint from the constraint function.
 
 ### Inequality Constraints 
 
