@@ -63,7 +63,7 @@ I = OrdinalSpace([5, 15], var_name='ordinal')
 N = NominalSpace(['OK', 'A', 'B', 'C', 'D', 'E', 'F', 'G'], var_name='nominal')
 ```
 
-## Handling the Constraints
+## Handling Constraints
 
 The optimization constraints are handled through imposing a _dynamic penalty_ value to the acquisition function when being optimized to propose new candidate solutions. It is straightforward to implement your own equality or inequality constraints:
 
