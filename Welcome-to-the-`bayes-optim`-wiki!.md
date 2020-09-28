@@ -1,5 +1,3 @@
-# Welcome to the `bayes-optim` wiki!
-
 ## Creating the Search Space
 
 Generally, 
@@ -42,4 +40,10 @@ Integer (ordinal) variables can be specified as
 ```python
 from bayes_optim import OrdinalSpace
 I = OrdinalSpace([5, 15], var_name='ordinal')
+```
+
+## Handling the Constraints
+
+```python
+
 ```
