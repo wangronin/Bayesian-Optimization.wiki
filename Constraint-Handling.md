@@ -1,6 +1,5 @@
-Under Construction <img width="45" alt="schermafbeelding 2017-09-27 om 23 08 12" src="https://user-images.githubusercontent.com/7254997/30937972-c9632d04-a3d8-11e7-87f3-c44ce2b86d24.png">
+## Handling the Constraints <img width="45" alt="schermafbeelding 2017-09-27 om 23 08 12" src="https://user-images.githubusercontent.com/7254997/30937972-c9632d04-a3d8-11e7-87f3-c44ce2b86d24.png">
 
-## Handling the Constraints
 
 It is common to consider a constrained optimization task, where the search procedure has to respect the equality and inequality conditions, namely, `h(x) = 0 & g(x) <= 0`. The optimization constraints are handled through imposing a _dynamic penalty_ value to the acquisition function when being optimized to propose new candidate solutions. It is straightforward to implement your own equality or inequality constraints.
 
