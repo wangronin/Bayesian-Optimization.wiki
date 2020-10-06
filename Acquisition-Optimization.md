@@ -1,0 +1,5 @@
+The acquisition function, its parameters, and the optimization procedure and setup thereof can be controlled through the following arguments to the `BO` class:
+
+- `acquisition_fun: str = 'EI'` should take one of the class name defined in file [AcquisitionFunction.py](https://github.com/wangronin/Bayesian-Optimization/blob/master/bayes_optim/AcquisitionFunction.py), e.g., `'EI', 'PI', 'UCB', 'MGFI'`.
+- `acquisition_par: dict = {}` is the extra parameter of the specified acquisition function and is passed to the constructor of the acquisition function when creating it. For instance, the `'MGFI'` takes as input an additional parameter `t` (which resembles the temperature as in simulated annealing) and such a parameter can be fed in as `acquisition_par = {'t' : 2}`.
+- `acquisition_optimization: dict = {}`
