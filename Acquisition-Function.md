@@ -1,3 +1,5 @@
+## Acquisition Function <img width="45" alt="schermafbeelding 2017-09-27 om 23 08 12" src="https://user-images.githubusercontent.com/7254997/30937972-c9632d04-a3d8-11e7-87f3-c44ce2b86d24.png">
+
 The acquisition function, its parameters, and the optimization procedure and setup thereof can be controlled through the following arguments to the `BO` class:
 
 - `acquisition_fun: str = 'EI'` should take one of the class name defined in file [AcquisitionFunction.py](https://github.com/wangronin/Bayesian-Optimization/blob/master/bayes_optim/AcquisitionFunction.py), e.g., `'EI', 'PI', 'UCB', 'MGFI'`.
